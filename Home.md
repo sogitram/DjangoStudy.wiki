@@ -27,8 +27,8 @@ Welcome to the DjangoStudy wiki!
   ##### User
   * Create superuser ```python manage.py createsuperuser```
   * Delete superuser
-  <br>```python manage.py shell``
-  <br>```from django.contrib.auth.models import User```
+  <br>```python manage.py shell```
+  <br> ```from django.contrib.auth.models import User```
   <br>```User.objects.get(username="yourname", is_superuser=True).delete()```
 
   ##### Ref Web
