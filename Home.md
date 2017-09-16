@@ -8,15 +8,11 @@ Welcome to the DjangoStudy wiki!
 <br>```virtualenv ENV```
 <br>```. env/bin/activate```
 * [venv](https://docs.python.org/3/library/venv.html)
-<br>```python -m venv myapp```
-<br>
-  ```
-  python3.6 -m venv env --without-pip
-  source env/bin/activate
-  curl https://bootstrap.pypa.io/get-pip.py | python
-  deactivate
-  source env/bin/activate
-  ```
+<br>```python3 -m venv env --without-pip```
+<br>```source env/bin/activate```
+<br>```curl https://bootstrap.pypa.io/get-pip.py | python```
+<br>```deactivate```
+<br>```source env/bin/activate```
 
   ##### start project
   * ```pip3 install django```
