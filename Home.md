@@ -32,5 +32,5 @@ Welcome to the DjangoStudy wiki!
   <br>```User.objects.get(username="yourname", is_superuser=True).delete()```
 
   ##### Ref Web
-  * [Djanog Tutorial]((https://tutorial.djangogirls.org/ko/django_start_project/))
+  * [Djanog Tutorial](https://tutorial.djangogirls.org/ko/django_start_project/)
   * [Djangogirls](https://tutorial.djangogirls.org/ko/django_start_project/)
