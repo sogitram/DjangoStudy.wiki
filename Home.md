@@ -4,15 +4,20 @@ Welcome to the DjangoStudy wiki!
 
 ##### virtual Envirnment
 * virtualenv
-<br>```sudo pip3 install virtualenv```
-<br>```virtualenv ENV```
-<br>```. env/bin/activate```
+  ```
+  sudo pip3 install virtualenv
+  virtualenv ENV
+  . env/bin/activate
+  ```
 * [venv](https://docs.python.org/3/library/venv.html)
-<br>```python3 -m venv env --without-pip```
-<br>```source env/bin/activate```
-<br>```curl https://bootstrap.pypa.io/get-pip.py | python```
-<br>```deactivate```
-<br>```source env/bin/activate```
+    ```
+    python -m venv myapp
+    python3.6 -m venv env --without-pip
+    source env/bin/activate
+    curl https://bootstrap.pypa.io/get-pip.py | python
+    deactivate
+    source env/bin/activate
+    ```
 
   ##### start project
   * ```pip3 install django```
@@ -25,11 +30,16 @@ Welcome to the DjangoStudy wiki!
   * apply migrations ```python manage.py migrate app-name```
 
   ##### User
-  * Create superuser ```python manage.py createsuperuser```
+  * Create superuser
+    ```
+    python manage.py createsuperuser
+    ```
   * Delete superuser
-  <br>```python manage.py shell```
-  <br> ```from django.contrib.auth.models import User```
-  <br>```User.objects.get(username="yourname", is_superuser=True).delete()```
+    ```
+    python manage.py shell
+    from django.contrib.auth.models import User
+    User.objects.get(username="yourname", is_superuser=True).delete()
+    ```
 
   ##### Ref Web
   * [Djanog Tutorial](https://tutorial.djangogirls.org/ko/django_start_project/)
