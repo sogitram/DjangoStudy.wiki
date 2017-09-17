@@ -4,11 +4,11 @@ Welcome to the DjangoStudy wiki!
 
 ##### virtual Envirnment
 * virtualenv
-  ```
+  <!-- ```
   sudo pip3 install virtualenv
   virtualenv -p python3 envname
   . env/bin/activate
-  ```
+  ``` -->
 * [venv](https://docs.python.org/3/library/venv.html)
     ```
     python -m venv myapp
