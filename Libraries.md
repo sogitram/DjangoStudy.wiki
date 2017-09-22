@@ -1,6 +1,6 @@
 ### library
 
-##### [tagging](http://django-tagging.readthedocs.io/en/develop/)
+##### [Tagging](http://django-tagging.readthedocs.io/en/develop/)
 
 * ```pip install django-tagging```
 
