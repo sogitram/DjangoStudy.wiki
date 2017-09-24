@@ -3,12 +3,12 @@ Welcome to the DjangoStudy wiki!
 ### [Django](https://www.djangoproject.com/)
 
 ##### virtual Envirnment
-* virtualenv
-  <!-- ```
+* [virtualenv](https://virtualenv.pypa.io/en/stable/)
+  ```
   sudo pip3 install virtualenv
   virtualenv -p python3 envname
   . env/bin/activate
-  ``` -->
+  ```
 * [venv](https://docs.python.org/3/library/venv.html)
     ```
     python -m venv myapp
