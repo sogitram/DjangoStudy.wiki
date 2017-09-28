@@ -21,28 +21,28 @@ Welcome to the DjangoStudy wiki!
   source env/bin/activate
   ```
 
-  ##### start project
-  * ```pip3 install django```
-  * ```django-admin startproject mysite .```
-  * ```python manage.py migrate```
-  * ```python manage.py runserver```
-  * app ```python manage.py startapp app-name```
-  * [Model](https://docs.djangoproject.com/en/1.11/ref/models/)
-  * add model ```python manage.py makemigrations app-name```
-  * apply migrations ```python manage.py migrate app-name```
+##### start project
+* ```pip3 install django```
+* ```django-admin startproject mysite .```
+* ```python manage.py migrate```
+* ```python manage.py runserver```
+* app ```python manage.py startapp app-name```
+* [Model](https://docs.djangoproject.com/en/1.11/ref/models/)
+* add model ```python manage.py makemigrations app-name```
+* apply migrations ```python manage.py migrate app-name```
 
-  ##### User
-  * Create superuser
-    ```
-    python manage.py createsuperuser
-    ```
-  * Delete superuser
-    ```
-    python manage.py shell
-    from django.contrib.auth.models import User
-    User.objects.get(username="yourname", is_superuser=True).delete()
-    ```
+##### User
+* Create superuser
+```
+python manage.py createsuperuser
+```
+* Delete superuser
+```
+python manage.py shell
+from django.contrib.auth.models import User
+User.objects.get(username="yourname", is_superuser=True).delete()
+```
 
-  ##### Ref Web
-  * [Djanog Tutorial](https://tutorial.djangogirls.org/ko/django_start_project/)
-  * [Djangogirls](https://tutorial.djangogirls.org/ko/django_start_project/)
+##### Ref Web
+* [Djanog Tutorial](https://tutorial.djangogirls.org/ko/django_start_project/)
+* [Djangogirls](https://tutorial.djangogirls.org/ko/django_start_project/)
