@@ -6,18 +6,20 @@ Welcome to the DjangoStudy wiki!
 * [virtualenv](https://virtualenv.pypa.io/en/stable/)
   ```
   sudo pip3 install virtualenv
-  virtualenv -p python3 envname
+  virtualenv env
+  virtualenv -p python3.6 envname
   . env/bin/activate
   ```
 * [venv](https://docs.python.org/3/library/venv.html)
-    ```
-    python -m venv myapp
-    python3.6 -m venv env --without-pip
-    source env/bin/activate
-    curl https://bootstrap.pypa.io/get-pip.py | python
-    deactivate
-    source env/bin/activate
-    ```
+  ```
+  python -m venv myapp
+
+  python3.6 -m venv env --without-pip
+  source env/bin/activate
+  curl https://bootstrap.pypa.io/get-pip.py | python
+  deactivate
+  source env/bin/activate
+  ```
 
   ##### start project
   * ```pip3 install django```
