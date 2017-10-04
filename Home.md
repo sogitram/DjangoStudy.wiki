@@ -28,8 +28,8 @@ Welcome to the DjangoStudy wiki!
 * ```python manage.py runserver```
 * app ```python manage.py startapp app-name```
 * [Model](https://docs.djangoproject.com/en/1.11/ref/models/)
-* add model ```python manage.py makemigrations app-name```
-* apply migrations ```python manage.py migrate app-name```
+* ```python manage.py makemigrations app-name```
+* ```python manage.py migrate app-name```
 
 ##### User
 * Create superuser
@@ -44,5 +44,5 @@ User.objects.get(username="yourname", is_superuser=True).delete()
 ```
 
 ##### Ref Web
-* [Djanog Tutorial](https://tutorial.djangogirls.org/ko/django_start_project/)
+* [Django Tutorial](https://docs.djangoproject.com/en/1.11/intro/)
 * [Djangogirls](https://tutorial.djangogirls.org/ko/django_start_project/)
